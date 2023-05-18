@@ -757,3 +757,13 @@ Constructores | Tanto Java como Python utilizan los constructores como métodos 
 </body>
 
 </html>
+
+
+
+Bibliografía:
+
+Corredera, P. Á. (28 de Mayo de 2020). ciberninjas.com. Obtenido de https://ciberninjas.com/java-vs-python-diferencias/
+
+Neira, I. (s.f.). Canva. Obtenido de https://www.canva.com/design/DAFiY1oyssU/pSEEuwZ9XcYQ9gEFSAye6w/edit
+
+talenthackers. (29 de Diciembre de 2021). Obtenido de https://blog.talenthackers.net/python-vs-java-comparando-lenguajes-y-usos
