@@ -20,6 +20,29 @@ Aun así, se debe tener en consideración que hay momentos donde su uso es innec
 Ilustración 1: Primera clase en Python
 ![image](https://github.com/ProgOrientadaObjetos-P-A-AA2023/consulta01-1bim-nahomi2004/assets/130590557/b008adbb-7141-4778-b5bd-9f8237d03c27)
 
+2. Métodos en Python
+
+Los métodos en Python son las acciones o funciones que realizará el objeto. Sin embargo, este lenguaje tiene una característica especial, y es que el objeto es el primer argumento que es pasado a la función.
+
+Para entenderlo mejor, tenemos una clase llamada: MyClass 
+
+Esta tiene un objeto llamado x, y llamamos una función llamada f. Para llamar a la función se utilizaría: MyClass.f(x) 
+
+Esto es equivalente a llamar a la función de la siguiente forma: x.f()
+
+Esto se debe a que el objeto del método es insertado antes que el primer argumento. (Python Software Foundation, 2023)
+
+Los métodos son como funciones en Python, pues tienen el mismo formato, además se definen con la palabra clave def. La diferencia con las funciones es que los métodos necesitan convenientemente un argumento llamado self, si no ponemos este argumento Python nos arrojará un error.
+
+La palabra self sirve para que, al llamar al método el primer argumento que este reciba sea el objeto mismo. Esto lo se explicará más adelante. 
+
+Ilustración 2: Clase AutosClasicos
+![image](https://github.com/ProgOrientadaObjetos-P-A-AA2023/consulta01-1bim-nahomi2004/assets/130590557/08600e69-6717-45ea-82c4-37c9cb051980)
+
+Ilustración 3: Run Class AutosClasicos
+![image](https://github.com/ProgOrientadaObjetos-P-A-AA2023/consulta01-1bim-nahomi2004/assets/130590557/3a2bf887-2ef6-4b62-9fcf-51aeeb743bd2)
+
+
 Bibliografía:
 
 Ali, A.-R. (25 de Febrero de 2016). envatotuts. Obtenido de https://code.tutsplus.com/tutorials/a-smooth-refresher-on-pythons-classes-and-objects--cms-25598
