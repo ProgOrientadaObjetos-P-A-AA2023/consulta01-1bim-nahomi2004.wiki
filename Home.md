@@ -21,5 +21,7 @@ Ilustración 1: Primera clase en Python
 ![image](https://github.com/ProgOrientadaObjetos-P-A-AA2023/consulta01-1bim-nahomi2004/assets/130590557/b008adbb-7141-4778-b5bd-9f8237d03c27)
 
 Bibliografía:
+
 Ali, A.-R. (25 de Febrero de 2016). envatotuts. Obtenido de https://code.tutsplus.com/tutorials/a-smooth-refresher-on-pythons-classes-and-objects--cms-25598
+
 IONOS. (9 de Febrero de 2023). Obtenido de https://www.ionos.es/digitalguide/paginas-web/desarrollo-web/python-pass/#:~:text=Python%20pass%20es%20un%20marcador,La%20sentencia%20conserva%20la%20sintaxis.
