@@ -24,4 +24,6 @@ Bibliografía:
 
 Ali, A.-R. (25 de Febrero de 2016). envatotuts. Obtenido de https://code.tutsplus.com/tutorials/a-smooth-refresher-on-pythons-classes-and-objects--cms-25598
 
+Python Software Foundation. (16 de Mayo de 2023). Obtenido de https://docs.python.org/es/3/tutorial/classes.html
+
 IONOS. (9 de Febrero de 2023). Obtenido de https://www.ionos.es/digitalguide/paginas-web/desarrollo-web/python-pass/#:~:text=Python%20pass%20es%20un%20marcador,La%20sentencia%20conserva%20la%20sintaxis.
